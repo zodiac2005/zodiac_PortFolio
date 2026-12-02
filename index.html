@@ -5,9 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Amine Antra - Full-Stack Web Developer | Build Beautiful Web Solutions</title>
     <meta name="description" content="Full-Stack Developer specializing in modern web applications. Build beautiful, high-performance solutions that convert.">
+    <meta name="theme-color" content="#0f172a">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="asset/style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body class="body">
     <!-- ========== NAVIGATION ========== -->
@@ -35,25 +38,29 @@
                     <button class="btn btn-secondary" onclick="document.getElementById('work').scrollIntoView({behavior: 'smooth'})">View My Work</button>
                 </div>
             </div>
-            
-            <div class="my-img">
-                <div class="cercle-blue"></div>
-                <div class="cercle-black"></div>
-                <img src="imgs/IMG_removebg.jpg.png" alt="Amine Antra - Full Stack Developer">
-            </div>
+
         </div>
     </section>
 
-    <!-- ========== TECH STACK ========== -->
-    <div class="lang-pro">
-        <h3>HTML</h3><ion-icon class="lang-icon" name="logo-html5"></ion-icon>
-        <h3>CSS</h3><ion-icon class="lang-icon" name="logo-css3"></ion-icon>
-        <h3>JavaScript</h3><ion-icon class="lang-icon" name="logo-javascript"></ion-icon>
-        <h3>Python</h3><ion-icon class="lang-icon" name="logo-python"></ion-icon>
-        <h3>PHP</h3><i class="fa-brands fa-php lang-icon"></i>
-        <h3>Bootstrap</h3><ion-icon class="lang-icon" name="layers-outline"></ion-icon>
-        <h3>Tailwind</h3><ion-icon class="lang-icon" name="color-palette-outline"></ion-icon>
-    </div>
+    <!-- ========== TECHNOLOGY STACK ========== -->
+    <section class="tech-stack-section" aria-labelledby="tech-stack-title">
+        <div class="tech-stack-container">
+            <h2 class="tech-stack-title" id="tech-stack-title">Technologies &amp; Stack</h2>
+            <div class="lang-pro" aria-label="Technology stack">
+                <div class="skill-badge"><ion-icon class="lang-icon" name="logo-html5"></ion-icon><h3>HTML</h3></div>
+                <div class="skill-badge"><ion-icon class="lang-icon" name="logo-css3"></ion-icon><h3>CSS</h3></div>
+                <div class="skill-badge"><ion-icon class="lang-icon" name="logo-javascript"></ion-icon><h3>JavaScript</h3></div>
+                <div class="skill-badge"><ion-icon class="lang-icon" name="logo-python"></ion-icon><h3>Python</h3></div>
+                <div class="skill-badge"><i class="fa-brands fa-php lang-icon" aria-hidden="true"></i><h3>PHP</h3></div>
+                <div class="skill-badge"><i class="fa-solid fa-code lang-icon" aria-hidden="true"></i><h3>C#</h3></div>
+                <div class="skill-badge"><i class="fa-brands fa-java lang-icon" aria-hidden="true"></i><h3>Java</h3></div>
+                <div class="skill-badge"><i class="fa-brands fa-microsoft lang-icon" aria-hidden="true"></i><h3>.NET</h3></div>
+                <div class="skill-badge"><i class="fa-brands fa-node-js lang-icon" aria-hidden="true"></i><h3>Express</h3></div>
+                <div class="skill-badge"><ion-icon class="lang-icon" name="layers-outline"></ion-icon><h3>Bootstrap</h3></div>
+                <div class="skill-badge"><ion-icon class="lang-icon" name="color-palette-outline"></ion-icon><h3>Tailwind CSS</h3></div>
+            </div>
+        </div>
+    </section>
 
     <!-- ========== SOCIAL PROOF SECTION ========== -->
     <section class="social-proof">
@@ -61,7 +68,7 @@
             <h2 class="section-title">Proven Track Record</h2>
             <div class="proof-grid">
                 <div class="proof-card">
-                    <div class="proof-number">3+</div>
+                    <div class="proof-number">4+</div>
                     <p class="proof-text">Full-Stack Projects Delivered</p>
                 </div>
                 <div class="proof-card">
@@ -73,7 +80,7 @@
                     <p class="proof-text">On-Time Delivery</p>
                 </div>
                 <div class="proof-card">
-                    <div class="proof-number">7+</div>
+                    <div class="proof-number">11+</div>
                     <p class="proof-text">Technologies Mastered</p>
                 </div>
             </div>
@@ -164,6 +171,8 @@
                                 <li><strong>Backend:</strong> Developed server-side logic using PHP</li>
                                 <li><strong>Database:</strong> Designed robust data structure for products and orders</li>
                                 <li><strong>Admin Panel:</strong> Created powerful dashboard for inventory management</li>
+                                <li><strong>Automated Reporting:</strong> Integrated scheduled sales and inventory reports with email delivery using n8n/backend automation.</li>
+                                <li><strong>AI Reclamation Agent:</strong> Built an AI support agent to process, categorize, and respond to customer complaints and reclamations.</li>
                             </ul>
                         </div>
                         <div class="cs-section">
@@ -174,13 +183,55 @@
                                 <span class="result-item">🔒 Secure order management</span>
                                 <span class="result-item">⚙️ Real-time admin dashboard</span>
                                 <span class="result-item">✅ 95% client satisfaction</span>
+                                <span class="result-item">📊 Scheduled sales and inventory reports, delivered by email</span>
+                                <span class="result-item">🤖 AI agent for complaint processing and responses</span>
                             </div>
                         </div>
+
                     </div>
                     <a href="https://github.com/zodiac2005/system_managment/tree/master" class="case-link" target="_blank">View on GitHub →</a>
                 </div>
                 <div class="cs-image">
                     <img id="system-manager-image" src="imgs/dashbored.png" alt="System Manager Store screenshot">
+                </div>
+            </div>
+
+            <!-- Case Study 3: Dar Al-Ma'rifa -->
+            <div class="case-study book-case-study">
+                <div class="cs-content">
+                    <h3 class="cs-title">Dar Al-Ma'rifa (<span lang="ar" dir="rtl">دار المعرفة</span>) – Online Bookstore &amp; Library Platform</h3>
+                    <div class="cs-details">
+                        <div class="cs-section">
+                            <h4>The Challenge</h4>
+                            <p>A Moroccan bookstore needed a modern, bilingual and Arabic-first e-commerce experience for browsing books, novels, and categories on desktop and mobile.</p>
+                        </div>
+                        <div class="cs-section">
+                            <h4>My Approach</h4>
+                            <ul>
+                                <li><strong>Frontend:</strong> Designed a responsive RTL Arabic storefront with category filtering, search, and a mobile-first cart using HTML, Tailwind CSS, and JavaScript.</li>
+                                <li><strong>Backend &amp; Database:</strong> Engineered a scalable Node.js/Express API with MariaDB for book catalogs, MAD pricing, user accounts, and order processing.</li>
+                            </ul>
+                        </div>
+                        <div class="cs-section">
+                            <h4>The Results</h4>
+                            <div class="results">
+                                <span class="result-item">📚 Arabic RTL catalog and search</span>
+                                <span class="result-item">📱 Seamless mobile and desktop shopping</span>
+                                <span class="result-item">🛒 Instant cart and checkout in MAD (د.م)</span>
+                                <span class="result-item">⚡ Fast, scalable backend architecture</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="cs-image book-showcase" role="group" aria-label="Dar Al-Ma'rifa desktop and mobile storefront mockups">
+                    <figure class="book-mockup book-mockup-desktop">
+                        <img src="imgs/dar-al-marifa-desktop.jpeg" alt="Dar Al-Ma'rifa Arabic bookstore displayed on a laptop" loading="lazy" decoding="async">
+                        <figcaption>Desktop storefront</figcaption>
+                    </figure>
+                    <figure class="book-mockup book-mockup-mobile">
+                        <img src="imgs/dar-al-marifa-mobile.jpeg" alt="Dar Al-Ma'rifa Arabic bookstore displayed on a phone" loading="lazy" decoding="async">
+                        <figcaption>Mobile storefront</figcaption>
+                    </figure>
                 </div>
             </div>
         </div>
@@ -211,7 +262,7 @@
                 </div>
                 <div class="about-stats">
                     <div class="stat-item">
-                        <h3>3+</h3>
+                        <h3>4+</h3>
                         <p>Completed Projects</p>
                     </div>
                     <div class="stat-item">
@@ -294,8 +345,8 @@
         </div>
     </footer>
 
-    <script src="asset/script.js"></script>  
     <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+    <script src="asset/script.js" defer></script>
 </body>
 </html>
